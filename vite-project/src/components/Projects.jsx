@@ -17,9 +17,24 @@ const PROJECT_LIST = [
     link: 'https://github.com/SathwikPerla/Website-Automate-Agent',
   },
   {
+    name: 'MindMeet-AI',
+    desc: 'An innovative AI meeting assistant for transcripts and summaries.',
+    link: 'https://github.com/SathwikPerla/MindMeet-AI',
+  },
+  {
+    name: 'LexGaurd',
+    desc: 'A legal compliance and guardrail system for enterprise AI.',
+    link: 'https://github.com/SathwikPerla/LexGaurd',
+  },
+  {
     name: 'Google-NotebookLM-RAG',
     desc: 'Retrieval-Augmented Generation system using NotebookLM capabilities.',
     link: 'https://github.com/SathwikPerla/Google-NotebookLM-RAG',
+  },
+  {
+    name: 'Campus_Connect',
+    desc: 'A platform to connect campus students, share events, and collaborate.',
+    link: 'https://github.com/SathwikPerla/Campus_Connect',
   },
   {
     name: 'Search-Typeahead-System',
@@ -27,9 +42,9 @@ const PROJECT_LIST = [
     link: 'https://github.com/SathwikPerla/Search-Typeahead-System',
   },
   {
-    name: 'MindMeet-AI',
-    desc: 'An innovative AI meeting assistant for transcripts and summaries.',
-    link: 'https://github.com/SathwikPerla/MindMeet-AI',
+    name: 'Multi-Threaded-HTTP-Server',
+    desc: 'A robust, multi-threaded server capable of handling concurrent HTTP requests.',
+    link: 'https://github.com/SathwikPerla/Multi-Threaded-HTTP-Server',
   },
   {
     name: 'EndTerm-Project-IMDB',
@@ -40,21 +55,6 @@ const PROJECT_LIST = [
     name: 'Dynamic-Recipe-Suggester',
     desc: 'A smart application that suggests recipes based on available ingredients.',
     link: 'https://github.com/SathwikPerla/Dynamic-Recipe-Suggester',
-  },
-  {
-    name: 'Multi-Threaded-HTTP-Server',
-    desc: 'A robust, multi-threaded server capable of handling concurrent HTTP requests.',
-    link: 'https://github.com/SathwikPerla/Multi-Threaded-HTTP-Server',
-  },
-  {
-    name: 'Campus_Connect',
-    desc: 'A platform to connect campus students, share events, and collaborate.',
-    link: 'https://github.com/SathwikPerla/Campus_Connect',
-  },
-  {
-    name: 'LexGaurd',
-    desc: 'A legal compliance and guardrail system for enterprise AI.',
-    link: 'https://github.com/SathwikPerla/LexGaurd',
   },
 ]
 

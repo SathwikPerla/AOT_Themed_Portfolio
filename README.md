@@ -16,15 +16,15 @@ An immersive, cinematic portfolio project themed around Attack on Titan (Shingek
 This portfolio showcases the following key projects:
 
 1. **[ScrollStamp](https://scrollstamp.lovable.app/)** - A tool designed to improve efficiency in day-to-day life.
-2. **[EndTerm-Project-IMDB](https://github.com/SathwikPerla/EndTerm-Project-IMDB)** - An IMDb clone with dynamic movie fetching and detailed views.
-3. **[Dynamic-Recipe-Suggester](https://github.com/SathwikPerla/Dynamic-Recipe-Suggester)** - A smart application suggesting recipes based on available ingredients.
-4. **[Multi-Threaded-HTTP-Server](https://github.com/SathwikPerla/Multi-Threaded-HTTP-Server)** - A robust C++ multi-threaded server.
-5. **[Campus_Connect](https://github.com/SathwikPerla/Campus_Connect)** - A college platform connecting students for collaboration and event sharing.
-6. **[LexGaurd](https://github.com/SathwikPerla/LexGaurd)** - Legal compliance and guardrails for enterprise AI.
-7. **[Website-Automate-Agent](https://github.com/SathwikPerla/Website-Automate-Agent)** - An automated agent for website workflows.
-8. **[Google-NotebookLM-RAG](https://github.com/SathwikPerla/Google-NotebookLM-RAG)** - RAG implementation using Google NotebookLM.
-9. **[Search-Typeahead-System](https://github.com/SathwikPerla/Search-Typeahead-System)** - Typeahead search indexing.
-10. **[MindMeet-AI](https://github.com/SathwikPerla/MindMeet-AI)** - Meeting transcripts assistant.
+2. **[Website-Automate-Agent](https://github.com/SathwikPerla/Website-Automate-Agent)** - An automated agent for website workflows.
+3. **[MindMeet-AI](https://github.com/SathwikPerla/MindMeet-AI)** - Meeting transcripts assistant.
+4. **[LexGaurd](https://github.com/SathwikPerla/LexGaurd)** - Legal compliance and guardrails for enterprise AI.
+5. **[Google-NotebookLM-RAG](https://github.com/SathwikPerla/Google-NotebookLM-RAG)** - RAG implementation using Google NotebookLM.
+6. **[Campus_Connect](https://github.com/SathwikPerla/Campus_Connect)** - A college platform connecting students for collaboration and event sharing.
+7. **[Search-Typeahead-System](https://github.com/SathwikPerla/Search-Typeahead-System)** - Typeahead search indexing.
+8. **[Multi-Threaded-HTTP-Server](https://github.com/SathwikPerla/Multi-Threaded-HTTP-Server)** - A robust C++ multi-threaded server.
+9. **[EndTerm-Project-IMDB](https://github.com/SathwikPerla/EndTerm-Project-IMDB)** - An IMDb clone with dynamic movie fetching and detailed views.
+10. **[Dynamic-Recipe-Suggester](https://github.com/SathwikPerla/Dynamic-Recipe-Suggester)** - A smart application suggesting recipes based on available ingredients.
 
 ---
 
