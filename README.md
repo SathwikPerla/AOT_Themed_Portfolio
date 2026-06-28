@@ -1,6 +1,6 @@
 # AOT Themed Portfolio
 
-An immersive, cinematic portfolio project themed around Attack on Titan (Shingeki no Kyojin), customized for Sathwik Perla. This project features smooth scroll-driven animations powered by GSAP, visual storytelling elements, and a showcase of key development projects.
+An immersive, cinematic portfolio project themed around Attack on Titan (Shingeki no Kyojin), customized for myself. This project features smooth scroll-driven animations powered by GSAP, visual storytelling elements, and a showcase of key development projects.
 
 ## Features
 
